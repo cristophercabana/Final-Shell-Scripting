@@ -1,3 +1,0 @@
-Carpeta de prueba para la opción 8 de gestor_usuarios.sh.
-Selecciona esta carpeta para probar permisos de solo lectura, lectura/escritura y ACL heredadas.
-Los archivos son de ejemplo y se pueden modificar o borrar durante las pruebas.
