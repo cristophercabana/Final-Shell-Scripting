@@ -1,8 +1,6 @@
-# Copie este archivo como backup.conf y ajuste las rutas.
 # BASE apunta a la carpeta de este script; el origen es solo de demostración.
 BACKUP_SOURCES=("$BASE/demo/datos_clave")
 BACKUP_DIR="$BASE/backups"
 REPORT_DIR="$BASE/reportes"
 RETENTION_DAYS=14
-# Para enviar por correo, configure el sistema mailx/mail y escriba el destinatario.
-REPORT_MAIL_TO=""
+
