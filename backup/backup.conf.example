@@ -1,4 +1,4 @@
-# BASE apunta a la carpeta de este script; el origen es solo de demostración.
+
 BACKUP_SOURCES=("$BASE/demo/datos_clave")
 BACKUP_DIR="$BASE/backups"
 REPORT_DIR="$BASE/reportes"
