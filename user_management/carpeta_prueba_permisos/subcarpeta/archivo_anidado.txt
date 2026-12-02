@@ -1,0 +1,1 @@
+Archivo de ejemplo dentro de una subcarpeta.
