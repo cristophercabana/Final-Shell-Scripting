@@ -44,7 +44,3 @@ El gestor no se ejecuta con acciones de escritura durante las pruebas automátic
 ## Log de demostración
 
 El archivo de demostración contiene cinco fallos SSH de una IP, un intento con usuario inexistente, un fallo sudo y un acceso correcto. Con umbral 5 deben aparecer los eventos de autenticación y una alerta de posible fuerza bruta; el acceso correcto no se marca como evento crítico.
-
-## Límites de configuración antes del uso real
-
-El equipo aún debe confirmar qué carpetas de producción son críticas y, si exige correo electrónico, cuál es el destinatario y qué servidor de correo usar. El umbral de fuerza bruta se puede cambiar con `--umbral`. La periodicidad del monitor se documenta para una ejecución manual o cron del administrador; el respaldo incluye su propia opción segura de cron diario.
