@@ -27,9 +27,7 @@ Rocky Linux suele usar `/var/log/secure`; Ubuntu/Debian suelen usar `/var/log/au
 
 ## Configuración del respaldo
 
-Copie `backup/backup.conf.example` como `backup/backup.conf` y cambie `BACKUP_SOURCES` por los directorios que el equipo autorice como críticos. El ejemplo apunta a datos ficticios dentro del proyecto para evitar copiar información del sistema durante la demostración. La salida está fuera del origen de muestra. Los respaldos y sus reportes se guardan junto al script, en `backup/backups/` y `backup/reportes/`.
-
-El correo es opcional y requiere un destinatario en `REPORT_MAIL_TO` y un servicio `mailx`/`mail` configurado en la VM. Si no se configura, el reporte queda guardado localmente y el script lo informa; no envía datos a ningún destino externo. Sin configuración personalizada, el respaldo y reporte también se guardan en subcarpetas junto al script.
+Usa `backup/backup.conf` para configuración de `bash backup/backup_diario.sh`
 
 Para programar a diario a las 02:00, ejecute `bash backup/backup_diario.sh --instalar-cron`. Para quitar solo esa entrada del proyecto: `bash backup/backup_diario.sh --quitar-cron`. El script conserva las otras líneas del crontab. La tarea no se instala automáticamente.
 
